@@ -547,6 +547,13 @@ void Settings::SetDefaultConfigSettings()
 	// Set defaults
 	Config.FixSpeakerConfigType = true;
 
+#ifdef GEPROTON_MAC
+	// Altered for geproton-mac: installed as the runner's ddraw.dll, DirectDraw runs on Direct3D 9
+	// (DXMT's d3d9 on Metal) with fixed-function vertices; an ini or DXWRAPPER_* variable overrides.
+	Config.Dd7to9 = true;
+	Config.DdrawFixedFunctionVertex = true;
+#endif
+
 	// Set other default values
 	Config.LoopSleepTime = 120;
 	Config.WindowSleepTime = 500;

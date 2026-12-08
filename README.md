@@ -1,3 +1,5 @@
+> **Altered version.** This branch (`geproton-mac/v1.9.8700.25`) is a modified copy of [elishacloud/dxwrapper](https://github.com/elishacloud/dxwrapper) v1.9.8700.25 for the geproton-mac Wine runner. Built with `GEPROTON_MAC` defined, it defaults to `Dd7to9` with `DdrawFixedFunctionVertex` (see `Settings/Settings.cpp`). It is not the original software.
+
 ### 🚀 Support the Project! 🌟
 
 Your support fuels development of the `dd7to9` functionality to enable older games to run smoothly on current platforms. Whether it's a one-time boost via PayPal or ongoing monthly support on Patreon, your contribution ensures continued improvements and commitment to the growth of the project. Please note, your support is invaluable, but it won't influence specific game prioritization. Join us on this journey!
