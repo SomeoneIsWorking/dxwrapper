@@ -560,7 +560,15 @@ BOOL APIENTRY DllMain(HMODULE hModule, DWORD fdwReason, LPVOID lpReserved)
 			}
 
 			// Add Dd7to9 to the chain
-			if (Config.Dd7to9)
+			if (Config.Dd7to9 && Config.RealWrapperMode == dtype.ddraw)
+			{
+				// Altered for geproton-mac: as ddraw.dll there is no real ddraw beneath to chain onto
+				using namespace ddraw;
+				using namespace DdrawWrapper;
+				VISIT_PROCS_DDRAW(SET_WRAPPED_PROC);
+				VISIT_PROCS_DDRAW_SHARED(SET_WRAPPED_PROC);
+			}
+			else if (Config.Dd7to9)
 			{
 				using namespace ddraw;
 				using namespace DdrawWrapper;
